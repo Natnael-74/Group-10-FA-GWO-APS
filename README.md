@@ -32,7 +32,6 @@ Group-10-FA-GWO-APS/
 │   ├── evidence/
 │   └── metric-denominators.csv
 ├── docs/
-│   ├── experimental-protocol.md
 │   └── licenses/
 ├── requirements.txt
 ├── reproduce.sh
